@@ -18,6 +18,7 @@
 * postuler pour une équipe ou plusieurs équipes
 * supprimer ma candidature pour une équipe
 * sortir d'une équipe
+* déposer un ticket pour le staff
 
 ## En tant que propriétaire d'équipe, je dois pouvoir…
 
