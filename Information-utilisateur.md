@@ -17,3 +17,6 @@
 si non :
 * numéro étudiant
 * email etudiant
+
+
+ajoute un champ data qui peut contenir du JSON.
