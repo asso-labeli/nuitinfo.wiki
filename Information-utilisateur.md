@@ -1,4 +1,6 @@
 * email
+* mot de passe
+* login
 * nom
 * prénom
 * date de naissance
