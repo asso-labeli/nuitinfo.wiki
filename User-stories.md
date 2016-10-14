@@ -27,4 +27,3 @@
 * signaler un intérêt pour un participant sans équipe
 * déposer des demandes logistiques pour la Nuit
 * accepter la candidature d'un participant
-* supprimer l'équipe
